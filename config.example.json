@@ -1,0 +1,28 @@
+{
+  "utmify_api_token": "SEU_TOKEN_UTMIFY",
+  "utmify_integration_id": "ID_DA_INTEGRACAO_STRIPE_NA_UTMIFY",
+  "utmify_webhook_url": "https://api.utmify.com.br/webhooks/stripe-sale?id=ID_DA_INTEGRACAO",
+  "utmify_utms_script": "https://cdn.utmify.com.br/scripts/utms/latest.js",
+  "utm_template": "utm_source=FB&utm_campaign={{campaign.name}}|{{campaign.id}}&utm_medium={{adset.name}}|{{adset.id}}&utm_content={{ad.name}}|{{ad.id}}&utm_term={{placement}}",
+  "products_supabase": {
+    "url": "https://SEU_REF.supabase.co",
+    "service_role": "SERVICE_ROLE_DO_PAINEL",
+    "table": "saas_products",
+    "app_url": "https://seu-painel.vercel.app"
+  },
+  "campaigns_supabase": {
+    "url": "https://SEU_REF_CAMPANHAS.supabase.co",
+    "service_role": "SERVICE_ROLE_DO_BANCO_DE_CAMPANHAS"
+  },
+  "meta": {
+    "default_account_id": "act_000000000000000"
+  },
+  "stripe_sale_events": [
+    "checkout.session.completed",
+    "payment_intent.succeeded",
+    "charge.succeeded",
+    "charge.refunded",
+    "invoice.paid",
+    "customer.subscription.deleted"
+  ]
+}
